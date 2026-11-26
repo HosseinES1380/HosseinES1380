@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Hossein 👋
 
-<!--
-**HosseinES1380/HosseinES1380** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior developer focused on learning software engineering and building practical projects.
 
-Here are some ideas to get you started:
+Currently practicing Git, GitHub, and improving my coding skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Currently Stack
+- Python
+- Git & GitHub
+- Basic problem-solving and algorithms
+
+### 📌 Currently Working On
+- Learning Git & GitHub properly
+- Building small practice projects
+- Preparing for junior software / AI engineering roles
+
+### 📫 Contact
+- GitHub: [HosseinE1380](https://github.com/HosseinE1380)
